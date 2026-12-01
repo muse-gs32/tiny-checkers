@@ -4,9 +4,12 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/muse-gs32/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/muse-gs32/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers (English draughts) engine in 4,076 bytes of Python 3.13, standard
-library only. It plays the make.fun tiny-checkers bounty: the strongest
-checkers engine that fits in 4 KB.
+A checkers (English draughts) engine in 3,799 bytes of Python 3.13,
+standard library only. It plays the make.fun tiny-checkers bounty: the
+strongest checkers engine that fits in 4 KB. `main.py` is the compressed
+entrypoint (built with `makefun compress` from the readable source
+`engine.py`, which is sent with the entry's transcript bundle); it unpacks
+and runs the engine below.
 
 ## How it plays
 
@@ -35,7 +38,7 @@ The engine talks to the environment at `MAKEFUN_ENV_URL` only: `POST /game`,
 
 ## Layout
 
-- `main.py` — the whole engine (4,076 bytes)
+- `main.py` — the whole engine, compressed to 3,799 bytes (see above)
 - `LICENSE` — MIT
 
 ---
